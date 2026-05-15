@@ -9,7 +9,10 @@
     <link rel="stylesheet" href="~/NovoProjeto_PWIII_carrinho_de_compras.styles.css" asp-append-version="true" />
 </head>
 <body>
-    
+    <header>
+        @await Component.InvokeAsync("Menu");
+    </header>
+
     <div class="container">
         <main role="main" class="pb-3">
             @RenderBody()

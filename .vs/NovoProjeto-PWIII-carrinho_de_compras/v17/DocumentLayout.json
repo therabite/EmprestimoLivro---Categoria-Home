@@ -3,36 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\3mtec\\AppData\\Local\\SourceServer\\4f45ba69aaf2bf29b4813a6546589f33ba434536e3ca4cba6476bf8917e4a696\\NovoProjeto-PWIII-carrinho_de_compras\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\views\\shared\\components\\menu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\views\\shared\\components\\menu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\repository\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\repository\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\repository\\contract\\icategoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\repository\\contract\\icategoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\component\\menuviewcomponet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\component\\menuviewcomponet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|c:\\users\\3mtec\\downloads\\projetocarrinho-main\\novoprojeto-pwiii-carrinho_de_compras\\views\\home\\biblioteca.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EB4D3392-8F4B-4E2A-B419-33330186CE93}|NovoProjeto-PWIII-carrinho_de_compras\\NovoProjeto-PWIII-carrinho_de_compras.csproj|solutionrelative:novoprojeto-pwiii-carrinho_de_compras\\views\\home\\biblioteca.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,109 +21,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-13T14:57:51.384Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-13T14:51:39.956Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Categoria.cs",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Models\\Categoria.cs",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Models\\Categoria.cs",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Models\\Categoria.cs",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Models\\Categoria.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\3mtec\\AppData\\Local\\SourceServer\\4f45ba69aaf2bf29b4813a6546589f33ba434536e3ca4cba6476bf8917e4a696\\NovoProjeto-PWIII-carrinho_de_compras\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\AppData\\Local\\SourceServer\\4f45ba69aaf2bf29b4813a6546589f33ba434536e3ca4cba6476bf8917e4a696\\NovoProjeto-PWIII-carrinho_de_compras\\Program.cs",
+              "ToolTip": "C:\\Users\\3mtec\\AppData\\Local\\SourceServer\\4f45ba69aaf2bf29b4813a6546589f33ba434536e3ca4cba6476bf8917e4a696\\NovoProjeto-PWIII-carrinho_de_compras\\Program.cs",
+              "RelativeToolTip": "..\\..\\AppData\\Local\\SourceServer\\4f45ba69aaf2bf29b4813a6546589f33ba434536e3ca4cba6476bf8917e4a696\\NovoProjeto-PWIII-carrinho_de_compras\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T14:31:44.713Z",
+              "WhenOpened": "2026-05-15T13:30:30.103Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CategoriaRepository.cs",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\repository\\CategoriaRepository.cs",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\repository\\CategoriaRepository.cs",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\repository\\CategoriaRepository.cs",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\repository\\CategoriaRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T14:27:12.673Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ICategoriaRepository.cs",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\repository\\contract\\ICategoriaRepository.cs",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\repository\\contract\\ICategoriaRepository.cs",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\repository\\contract\\ICategoriaRepository.cs",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\repository\\contract\\ICategoriaRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T14:26:14.042Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MenuViewComponet.cs",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Component\\MenuViewComponet.cs",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Component\\MenuViewComponet.cs",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Component\\MenuViewComponet.cs",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Component\\MenuViewComponet.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-13T12:04:14.641Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Biblioteca.cshtml",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Home\\Biblioteca.cshtml",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Home\\Biblioteca.cshtml",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Home\\Biblioteca.cshtml",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Home\\Biblioteca.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-07T11:39:52.571Z"
+              "WhenOpened": "2026-05-15T13:27:03.308Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAD4vzMAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T11:29:17.197Z",
+              "DocumentIndex": 1,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
+              "RelativeDocumentMoniker": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
+              "ToolTip": "C:\\Users\\3mtec\\Downloads\\ProjetoCarrinho-main\\NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
+              "RelativeToolTip": "NovoProjeto-PWIII-carrinho_de_compras\\Views\\Shared\\Components\\Menu\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T14:51:39.956Z",
               "EditorCaption": ""
             }
           ]
